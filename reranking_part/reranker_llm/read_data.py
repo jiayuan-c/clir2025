@@ -26,7 +26,7 @@ def main():
     for lang in QUERY_LANGS_NEEDED:
         cfg = f"mlqa.{lang}.{lang}"
         for split in SPLITS:
-            print(f"\n⬇️ Downloading {cfg} / {split}")
+            print(f"\n Downloading {cfg} / {split}")
             ds = load_dataset(
                 "facebook/mlqa",
                 cfg,
@@ -45,7 +45,7 @@ if __name__ == "__main__":
 """
 Data loader for your CLIR reranking setup.
 
-INPUTS (your current folder structure):
+INPUTS 
 - TREC_DIR/*.trec
   format: qid Q0 doc_id rank score run
 - M3_DOC_DIR/*.docs.jsonl
@@ -67,11 +67,6 @@ OUTPUT:
     ]
   }
 
-IMPORTANT:
-- We DO NOT generate qid by hashing.
-- We use MLQA example["id"] as qid to match your TREC.
-- We DO NOT rebuild corpus from MLQA. We read doc text from your M3_DOC_DIR jsonl.
-"""
 
 import json
 from pathlib import Path
@@ -101,9 +96,6 @@ LANG_PAIRS = [
 ]
 # meaning: (context_lang, question_lang)
 
-# -------------------------
-# Utils
-# -------------------------
 def trec_path(context_lang: str, question_lang: str) -> Path:
     return TREC_DIR / f"{SPLIT}-context-{context_lang}-question-{question_lang}.trec"
 
