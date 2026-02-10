@@ -42,6 +42,7 @@ Files under `TREC_DIR/`, each line:
 Files under `M3_DOC_DIR/`, one JSON per line:
 ```json
 {"doc_id": "...", "text": "..."}
+```
 
 ## Project Structure
 
