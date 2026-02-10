@@ -43,7 +43,7 @@ if __name__ == "__main__":
 
 
 """
-Data loader for your CLIR reranking setup.
+Data loader for CLIR reranking setup.
 
 INPUTS 
 - TREC_DIR/*.trec
@@ -66,7 +66,7 @@ OUTPUT:
       ...
     ]
   }
-
+"""
 
 import json
 from pathlib import Path
