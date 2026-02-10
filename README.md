@@ -46,6 +46,7 @@ Files under `M3_DOC_DIR/`, one JSON per line:
 
 ## Project Structure
 
+```text
 reranker llm/
 ├─ TREC_DIR/                 # first-stage runs (.trec)
 ├─ M3_DOC_DIR/               # doc texts (.docs.jsonl)
@@ -61,6 +62,7 @@ reranker llm/
 ├─ pairwise_rerank_qwen.py
 ├─ pairwise_rerank_yi.py
 └─ evaluation.py
+```
 
 ## Requirements
 - Python 3.8+ (recommended)
@@ -71,12 +73,14 @@ pip install datasets transformers llmrankers tqdm
 ## Local Models
 Each reranker script expects a local model folder under models/
 
+```text
 models/deepseek-llm-7b-chat/
 models/gemma-7b-it/
 models/Meta-Llama-3.1-8B-Instruct/
 models/Mistral-7B-Instruct-v0.2/
 models/Qwen2.5-7B-Instruct/
 models/Yi-6B-Chat/
+```
 
 ## Reproduce
 
@@ -108,11 +112,12 @@ Output files are saved under each model’s output folder (e.g., `m3-test-pairwi
 
 ```text
 qid Q0 doc_id rank score run_tag
+```
 
 Step 4: Evaluate
 python evaluation.py
 
-# Input Format (rerank_input.jsonl)
+## Input Format (rerank_input.jsonl)
 Files under RERANK_INPUT_DIR/, each line is a JSON object:
 {
   "qid": "...",
