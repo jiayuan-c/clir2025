@@ -119,6 +119,7 @@ python evaluation.py
 
 ## Input Format (rerank_input.jsonl)
 Files under RERANK_INPUT_DIR/, each line is a JSON object:
+```json
 {
   "qid": "...",
   "query_lang": "...",
@@ -134,11 +135,12 @@ Files under RERANK_INPUT_DIR/, each line is a JSON object:
     }
   ]
 }
-
+```
 ## Output Format (TREC run)
 Output files are saved under each model’s output folder, each line:
+```json
 qid Q0 doc_id rank score run_tag
-
+```
 
 
 
