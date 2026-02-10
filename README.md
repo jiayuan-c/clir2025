@@ -1,8 +1,4 @@
-# group5
-
-
-
-## Evaluating Cross-lingual Information Retrieval Performance of English-based and Chinese-based LLMs
+# group5 Evaluating Cross-lingual Information Retrieval Performance of English-based and Chinese-based LLMs
 
 This repository contains the datasets, code, and evaluation scripts to reproduce the results of our experiment.
 
@@ -12,7 +8,7 @@ This repository contains the datasets, code, and evaluation scripts to reproduce
 -reranking_part/: Second-stage llm reranking and evaluation
 
 ## Datasets
-We used MLQA's dev set for our experiment, covering six languages (e.g. EN, DE, ES, ZH, HI, VI). You can directly download the json flies from data/dev or download the whole dataset from here[https://github.com/facebookresearch/MLQA].
+We used MLQA's dev set for our experiment, covering six languages (e.g. EN, DE, ES, ZH, HI, VI). You can directly download the json flies from data/dev or download the whole dataset from [here][https://github.com/facebookresearch/MLQA].
 
 ## Running Experiments
 ### 1. First-stage retrieval
