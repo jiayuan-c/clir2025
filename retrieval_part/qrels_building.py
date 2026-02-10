@@ -2,8 +2,8 @@ import json
 from pathlib import Path
 
 
-json_path = "/dataset/dev/dev-context-zh-question-zh.json"
-qrels_path = "D:/PycharmProjects/group5/dev_qrels/dev-qrel-context-zh-question-zh.txt"
+json_path = "../dataset/dev/dev-context-zh-question-zh.json"
+qrels_path = "dev_qrels/dev-qrel-context-zh-question-zh.txt"
 
 Path(qrels_path).parent.mkdir(parents=True, exist_ok=True)
 
