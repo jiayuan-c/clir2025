@@ -138,7 +138,7 @@ Files under RERANK_INPUT_DIR/, each line is a JSON object:
 ```
 ## Output Format (TREC run)
 Output files are saved under each model’s output folder, each line:
-```json
+```text
 qid Q0 doc_id rank score run_tag
 ```
 
