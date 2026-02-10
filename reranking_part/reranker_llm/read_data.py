@@ -14,13 +14,13 @@ reranker llm/mlqa/mlqa.{lang}.{lang}/{split}
 from pathlib import Path
 from datasets import load_dataset
 
-# 保存到 reranker llm/mlqa/ 下面（跟你截图一致）
+
 OUT = Path(__file__).resolve().parent / "mlqa"
 OUT.mkdir(parents=True, exist_ok=True)
 
 
 QUERY_LANGS_NEEDED = ["en", "hi", "vi", "zh", "de", "es"]
-SPLITS = ["validation"]  # 你文件名是 dev，一般对应 MLQA validation。需要 test 再加上。
+SPLITS = ["validation"] 
 
 def main():
     for lang in QUERY_LANGS_NEEDED:
@@ -36,13 +36,11 @@ def main():
             out_dir = OUT / cfg / split
             out_dir.parent.mkdir(parents=True, exist_ok=True)
             ds.save_to_disk(out_dir)
-            print(f"✅ Saved to {out_dir} | {len(ds)} samples")
+            print(f"Saved to {out_dir} | {len(ds)} samples")
 
 if __name__ == "__main__":
     main()
 
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 
 """
 Data loader for your CLIR reranking setup.
@@ -79,9 +77,7 @@ import json
 from pathlib import Path
 from typing import Dict, List, Tuple
 
-# -------------------------
-# Paths (relative to this file)
-# -------------------------
+
 BASE = Path(__file__).resolve().parent
 TREC_DIR = BASE / "TREC_DIR"
 M3_DOC_DIR = BASE / "M3_DOC_DIR"
@@ -89,12 +85,10 @@ MLQA_DIR = BASE / "mlqa"
 OUT_DIR = BASE / "RERANK_INPUT_DIR"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-SPLIT = "dev"          # your trec filenames start with dev-
+SPLIT = "dev"         
 MLQA_SPLIT = "validation"
 
-# -------------------------
-# Your exact language pairs from filenames
-# -------------------------
+
 LANG_PAIRS = [
     ("en", "en"),
     ("en", "hi"),
